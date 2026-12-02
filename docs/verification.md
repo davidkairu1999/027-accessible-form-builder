@@ -38,3 +38,7 @@ The Playwright core dependency is pinned to 1.65.1 through an override so axe an
 ## Limits
 
 Automated scans and scripted keyboard checks do not certify full WCAG compliance. Human screen-reader review is pending. Browser-local storage is unencrypted and evictable, with no concurrent-tab merge. The lightweight email rule is not an exhaustive standards validator. CI, publication SHA, deployment, and shared curriculum integration require their own release verification.
+
+## Verified release checkpoint
+
+The public repository, tested application SHA, successful workflow and verified live demonstration are recorded in [the release checkpoint](release.md). Application status is **Implemented**; personal learning remains pending.

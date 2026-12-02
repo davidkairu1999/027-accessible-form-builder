@@ -20,3 +20,7 @@ Actual production screenshots:
 Failure tests run in isolated contexts and emulate malformed definitions and storage quota failure. Do not corrupt a real saved definition for a demonstration.
 
 The final repository, published SHA, matching CI, and HTTPS deployment are verified separately during batch release. A local screenshot does not establish a working live URL.
+
+## Verified release checkpoint
+
+The public repository, tested application SHA, successful workflow and verified live demonstration are recorded in [the release checkpoint](release.md). Application status is **Implemented**; personal learning remains pending.

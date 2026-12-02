@@ -57,3 +57,7 @@ Install the matching Chromium binary if needed: `npx playwright install chromium
 Definitions are limited to 30 fields and 25 options per select. Browser storage is unencrypted and may be cleared or evicted. There is no multi-tab merge or remote synchronization. A malformed stored definition is preserved and blocks further persistence until manually repaired or cleared. Use one editing tab and retain unsaved work before reload.
 
 The reserved independent challenge is **conditional field visibility with cycle prevention and accessible announcements**. It remains unimplemented. Personal learning milestones remain pending.
+
+## Verified release checkpoint
+
+The public repository, tested application SHA, successful workflow and verified live demonstration are recorded in [the release checkpoint](docs/release.md). Application status is **Implemented**; personal learning remains pending.
